@@ -37,6 +37,7 @@
 ### 🌟 Projetos em Destaque
 
 - 🏆 [**enterprise-lakehouse-mcp-agent**](https://github.com/Jonatan-Oliveira/enterprise-lakehouse-mcp-agent): Agente Analítico autônomo no BigQuery via Custom Model Context Protocol (MCP) com validação estrita de schema (Zero Alucinações) e governança de custos FinOps.
+- 🏗️ [**modern-lakehouse-airflow-pyspark-dbt-duckdb**](https://github.com/Jonatan-Oliveira/modern-lakehouse-airflow-pyspark-dbt-duckdb): Modern Data Lakehouse sob Arquitetura Medalhão integrando Apache Airflow, processamento com PySpark, dbt Core, engine analítica DuckDB e Docker.
 - ⚡ [**Engenharia-Pipeline-GCP**](https://github.com/Jonatan-Oliveira/Engenharia-Pipeline-GCP): Pipeline de dados de ponta a ponta no Google Cloud Platform integrando Cloud Storage, BigQuery e Airflow.
 - ☁️ [**Projeto-de-Engenharia-de-Dados-na-Azure-E-commerce-Olist**](https://github.com/Jonatan-Oliveira/Projeto-de-Engenharia-de-Dados-na-Azure-E-commerce-Olist): Lakehouse moderno em Azure integrando Azure Data Factory, Databricks Delta Lake e modelagem dimensional.
 
