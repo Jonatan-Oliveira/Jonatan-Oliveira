@@ -6,7 +6,7 @@
   [![Portfólio](https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/JonatanOliveira)
   [![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonatan.jopbi@gmail.com)
 
-  <h3>Lead / Senior AI & Data Platform Engineer</h3>
+  <h3>AI Engineer | Senior Data Engineer</h3>
   <p>Especialista em <b>Inteligência Artificial Corporativa (Enterprise GenAI)</b>, <b>Sistemas Multi-Agentes</b>, <b>Model Context Protocol (MCP)</b> e <b>Modern Data Lakehouse</b>.</p>
 </div>
 
