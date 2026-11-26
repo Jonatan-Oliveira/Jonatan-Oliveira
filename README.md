@@ -1,47 +1,48 @@
-### Hi there, I'm Jonatan Oliveira! 👋
+### Olá, eu sou o Jonatan Oliveira! 👋
 
 <div align="center">
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonatan-oliveira-pereira/)
-  [![Portfolio](https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/JonatanOliveira)
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonatan.jopbi@gmail.com)
+  [![Portfólio](https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/JonatanOliveira)
+  [![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonatan.jopbi@gmail.com)
 
   <h3>Lead / Senior AI & Data Platform Engineer</h3>
-  <p>Specializing in <b>Enterprise GenAI</b>, <b>Autonomous Multi-Agent Systems</b>, <b>Model Context Protocol (MCP)</b> & <b>Modern Lakehouse Architecture</b>.</p>
+  <p>Especialista em <b>Inteligência Artificial Corporativa (Enterprise GenAI)</b>, <b>Sistemas Multi-Agentes</b>, <b>Model Context Protocol (MCP)</b> e <b>Modern Data Lakehouse</b>.</p>
 </div>
 
 ---
 
-### 🚀 About Me
+### 🚀 Sobre Mim
 
-- 🎓 **B.S. in Data Science** (2023) & **MBA in Supply Chain & Logistics** (2021).
-- 💼 **6+ years of production experience** architecting mission-critical data platforms on **Google Cloud Platform (BigQuery, Vertex AI, Composer 2)**, **Microsoft Azure**, and **AWS**.
-- 🤖 **Applied AI & Agentic Systems**: Architect of enterprise copilots connecting Large Language Models directly to data warehouses using **Model Context Protocol (MCP)**, strict schema grounding, and **AI Safety (Google Cloud Model Armor)**.
-- ⚙️ **Data Engineering Excellence**: Deep expertise in multi-tenant Lakehouse (Medallion architecture), Airflow DAG orchestration at scale, BigQuery FinOps, and Terraform Infrastructure as Code (IaC).
+- 🎓 **Bacharel em Ciência de Dados** (2023) & **MBA em Supply Chain e Logística Integrada** (2021).
+- 💼 **Mais de 6 anos de experiência sólida** desenhando, construindo e sustentando plataformas analíticas de alta escala no **Google Cloud Platform (BigQuery, Vertex AI, Composer 2)**, **Microsoft Azure** e **AWS**.
+- 🤖 **IA Aplicada & Sistemas Agênticos**: Experiência na concepção e implantação de copilotos corporativos conectando Modelos de Linguagem diretamente ao BigQuery via **Model Context Protocol (MCP)**, com ancoragem semântica estrita (RAG de regras e metadados) e segurança de IA com **Google Cloud Model Armor**.
+- ⚙️ **Engenharia de Dados & Confiabilidade**: Domínio avançado em arquitetura Medalhão multi-tenant, orquestração resiliente com Apache Airflow (Cloud Composer 2), FinOps no BigQuery e Infraestrutura como Código (Terraform).
+- 💼 **Modelo de Atuação**: Disponível para prestação de serviços (B2B / PJ - CNPJ ativo), consultorias técnicas e projetos de modernização de plataformas de dados e IA.
 
 ---
 
-### 🛠️ Core Tech Stack & Competencies
+### 🛠️ Principais Tecnologias & Competências
 
-| Domain | Technologies & Tools |
+| Domínio | Tecnologias e Ferramentas |
 |---|---|
-| **Artificial Intelligence & Agents** | Gemini Enterprise, Vertex AI, Model Context Protocol (MCP), Multi-Agent Orchestration, Enterprise RAG, Google Cloud Model Armor |
+| **Inteligência Artificial & Agentes** | Gemini Enterprise, Vertex AI, Model Context Protocol (MCP), Orquestração Multi-Agente, Enterprise RAG, Google Cloud Model Armor |
 | **Cloud & Data Warehousing** | Google Cloud Platform (BigQuery FinOps, Cloud Storage, Dataplex), Azure Synapse/Data Factory, AWS (S3, Glue, Athena) |
-| **Data Pipelines & Orchestration** | Apache Airflow (Cloud Composer 2), dbt Core, PySpark, Delta Lake, Kafka |
-| **DevOps & Infrastructure (IaC)** | Terraform / HCL, GitHub Actions (CI/CD), Docker, Git |
-| **Languages & Engineering** | Python 3 (Advanced), High-Performance Analytical SQL (GoogleSQL), Bash, pytest |
+| **Pipelines & Orquestração** | Apache Airflow (Cloud Composer 2), dbt Core, PySpark, Delta Lake, Kafka |
+| **DevOps & Infraestrutura (IaC)** | Terraform / HCL, GitHub Actions (CI/CD), Docker, Git |
+| **Linguagens & Engenharia** | Python 3 (Avançado), SQL Analítico de Alta Performance (GoogleSQL), Bash, pytest |
 
 ---
 
-### 🌟 Featured Projects
+### 🌟 Projetos em Destaque
 
-- 🏆 [**enterprise-lakehouse-mcp-agent**](https://github.com/Jonatan-Oliveira/enterprise-lakehouse-mcp-agent): Autonomous BigQuery Analytical Agent via Custom Model Context Protocol (MCP) with Zero-Hallucination Guardrails, Schema Grounding, and FinOps Cost Governance.
-- ⚡ [**Engenharia-Pipeline-GCP**](https://github.com/Jonatan-Oliveira/Engenharia-Pipeline-GCP): End-to-end data pipeline on Google Cloud Platform integrating Cloud Storage, BigQuery, and Airflow.
-- ☁️ [**Projeto-de-Engenharia-de-Dados-na-Azure-E-commerce-Olist**](https://github.com/Jonatan-Oliveira/Projeto-de-Engenharia-de-Dados-na-Azure-E-commerce-Olist): Modern Lakehouse on Azure integrating Azure Data Factory, Databricks Delta Lake, and dimensional modeling.
+- 🏆 [**enterprise-lakehouse-mcp-agent**](https://github.com/Jonatan-Oliveira/enterprise-lakehouse-mcp-agent): Agente Analítico autônomo no BigQuery via Custom Model Context Protocol (MCP) com validação estrita de schema (Zero Alucinações) e governança de custos FinOps.
+- ⚡ [**Engenharia-Pipeline-GCP**](https://github.com/Jonatan-Oliveira/Engenharia-Pipeline-GCP): Pipeline de dados de ponta a ponta no Google Cloud Platform integrando Cloud Storage, BigQuery e Airflow.
+- ☁️ [**Projeto-de-Engenharia-de-Dados-na-Azure-E-commerce-Olist**](https://github.com/Jonatan-Oliveira/Projeto-de-Engenharia-de-Dados-na-Azure-E-commerce-Olist): Lakehouse moderno em Azure integrando Azure Data Factory, Databricks Delta Lake e modelagem dimensional.
 
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jonatan-Oliveira&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Jonatan's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonatan-Oliveira&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Jonatan-Oliveira&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonatan-Oliveira&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 </div>
